@@ -21,7 +21,7 @@ COMMANDS
   version - print version
 ```
 
->  kmtools diff
+* kmtools diff
 
 ```
 Usage: kmtools diff [options] <matrix_1> <matrix_2>
@@ -33,5 +33,30 @@ Options:
   -k INT   size of k-mers of input matrices [31]
   -o FILE  write output matrix to FILE [stdout]
   -z       use kmtricks order of nucleotides: A<C<T<G
+  -h       print this help message
+```
+
+* kmtools fasta
+```
+Usage: kmtools fasta [options] <in.mat>
+
+Outputs k-mers of a k-mer matrix in FASTA format.
+k-mer size is inferred from the first non-empty line.
+
+Options:
+  -o FILE  output FASTA file of k-mers to FILE [stdout]
+  -h       print this help message
+```
+
+* kmtools 
+
+```
+Usage: kmtools fafmt [options] <input.fa>
+
+Filter a fasta file by length and writes its sequences in single lines
+
+Options:
+  -l INT   minimum sequence length [0]
+  -o FILE  output FASTA file of k-mers to FILE [stdout]
   -h       print this help message
 ```
