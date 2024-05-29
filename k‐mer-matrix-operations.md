@@ -1,5 +1,6 @@
 `kmat_tools` is a collection of tools to process text-based k-mer matrices
-``````
+
+```
 kmtools v0.2
 
 DESCRIPTION
@@ -19,7 +20,9 @@ COMMANDS
   unitig  - build a unitig matrix
   version - print version
 ```
+
 ## kmtools diff
+
 ```
 Usage: kmtools diff [options] <matrix_1> <matrix_2>
 
