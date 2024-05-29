@@ -21,7 +21,9 @@ COMMANDS
   version - print version
 ```
 
-* ## kmtools diff
+* 
+***
+kmtools diff
 
 ```
 Usage: kmtools diff [options] <matrix_1> <matrix_2>
