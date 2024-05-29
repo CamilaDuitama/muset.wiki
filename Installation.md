@@ -1,6 +1,6 @@
 # via CMake
 
-## Requirements:
+## Requirements
  - a recent version of GCC (or clang) that supports the C++17 standard
  - cmake >= 3.15
 
@@ -20,6 +20,7 @@ make
 
 ## Requirements
 - [ggcat](https://github.com/algbio/ggcat?tab=readme-ov-file#installation).
+- [miniconda](https://docs.anaconda.com/free/miniconda/miniconda-install.html)
 
 ## Installation
 You can install `kmtools` via conda:
