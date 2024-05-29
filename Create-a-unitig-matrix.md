@@ -1,5 +1,7 @@
 # Construction of an abundance unitig matrix
 
+The main utility of the kmat_tools suite is the module `kmtools pipeline` that produces abundance unitig matrices from an input set of FASTA/FASTQ files or an input k-mer matrix produced with `kmtricks`
+
 ````
 Usage : kmtools pipeline [-s] [-k KMER-SIZE] [-t NUM-THREADS] [-u MIN-UTG-SIZE] [-c MIN-COUNT] [-o OUT-DIR] [-r MIN-REC] [-m MINIMIZER-LENGTH] [-a KMAT-ABUNDANCE] [-n MIN-ZERO-COLUMNS | -f FRAC-SAMPLES-ABSENT] [-N MIN-NONZERO-COLUMNS | -F FRAC-SAMPLES-PRESENT] <input_seqfile>
 
