@@ -28,7 +28,7 @@ For options -n and -f, if neither is provided, -f with its default value is used
 For options -N and -F, if neither is specified, -F with its default value is used.
 ````
 
-## I don't have a k-mer matrix ready
+## I have FASTA/FASTQ files as input
 
 If you don't have a k-mer matrix ready make sure you create an fof file which is a file with one sample per line, with an ID and a list of files:
 
@@ -48,7 +48,7 @@ Then simply run:
 kmtools pipeline fof.txt
 ```
 
-## I already have my k-mer matrix
+## I have a k-mer matrix as input
 We recommend you run `kmtools pipeline` with the flag `-s` if you are familiar with `kmtricks`and/or have already produced a k-mer matrix on your own. Since this is a lengthy step, if you want to run the pipeline without doing the matrix creation, you should use this flag. 
 
 If you already have your k-mer matrix, make sure you used `kmtricks` following these guidelines:
