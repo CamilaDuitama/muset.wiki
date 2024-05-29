@@ -21,7 +21,7 @@ COMMANDS
   version - print version
 ```
 
-* kmtools diff
+kmtools diff
 
 ```
 Usage: kmtools diff [options] <matrix_1> <matrix_2>
@@ -49,7 +49,7 @@ Options:
   -h       print this help message
 ```
 
-* ## kmtools farms
+## kmtools fafmt
 
 ```
 Usage: kmtools fafmt [options] <input.fa>
@@ -61,3 +61,77 @@ Options:
   -o FILE  output FASTA file of k-mers to FILE [stdout]
   -h       print this help message
 ```
+
+## kmtools filter
+```
+Usage: kmtools filter [options] <in.mat>
+
+Filter a matrix by selecting k-mers that are potentially differential.
+
+Options:
+  -a INT    min abundance to define a k-mer as present in a sample [1]
+  -n INT    min number of samples for which a k-mer should be absent [10]
+  -f FLOAT  fraction of samples for which a k-mer should be absent (overrides -n)
+  -N INT    min number of samples for which a k-mer should be present [10]
+  -F FLOAT  fraction of samples for which a k-mer should be present (overrides -N)
+  -o FILE   output filtered matrix to FILE [stdout]
+  -v        verbose output
+  -h        print this help message
+```
+
+## kmtools merge
+```
+Usage: kmtools merge [options] <matrix_1> <matrix_2>
+
+Merge two input kmer-sorted matrices.
+
+Options:
+  -k INT   size of k-mers of input matrices [31]
+  -o FILE  write output matrix to FILE [stdout]
+  -z       use kmtricks order of nucleotides: A<C<T<G
+  -h       print this help message
+```
+
+## kmtools reverse 
+```
+Usage: kmtools reverse [options] <in.mat>
+
+Reverse-complement all k-mers in a k-mer matrix file.
+
+Options:
+  -k INT   k-mer size [31]
+  -o FILE  output reverse-complement matrix to FILE [stdout]
+  -h       print this help message
+```
+
+## kmtools select
+
+```
+Usage: kmtools select [options] <matrix_1> <matrix_2>
+
+Select lines from <matrix_2> corresponding to k-mers belonging to <matrix_1>.
+Input matrices are assumed to be sorted by k-mer.
+
+Options:
+  -k INT   size of k-mers in the input matrices [31]
+  -o FILE  output matrix to FILE [stdout]
+  -v       select k-mers that DO NOT belong to <matrix_1>
+  -z       use kmtricks order of nucleotides: A<C<T<G
+  -h       print this help message
+```
+
+## kmtools unitig
+```
+Usage: kmtools unitig [options] <unitigs.fasta> <kmer_matrix>
+
+Creates a unitig matrix.
+
+Options:
+  -k INT   k-mer size (must be <= 63) [31]
+  -m INT   minimizer length (must be < k) [15]
+  -o FILE  write unitig matrix to FILE [stdout]
+  -t INT   number of threads [1]
+  -h       print this help message
+```
+
+
