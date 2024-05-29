@@ -36,7 +36,8 @@ Options:
   -h       print this help message
 ```
 
-* kmtools fasta
+* ## kmtools fasta
+
 ```
 Usage: kmtools fasta [options] <in.mat>
 
@@ -48,7 +49,7 @@ Options:
   -h       print this help message
 ```
 
-* kmtools 
+* ## kmtools farms
 
 ```
 Usage: kmtools fafmt [options] <input.fa>
