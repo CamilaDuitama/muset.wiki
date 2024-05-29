@@ -21,7 +21,7 @@ COMMANDS
   version - print version
 ```
 
-kmtools diff
+## kmtools diff
 
 ```
 Usage: kmtools diff [options] <matrix_1> <matrix_2>
@@ -36,7 +36,7 @@ Options:
   -h       print this help message
 ```
 
-* ## kmtools fasta
+## kmtools fasta
 
 ```
 Usage: kmtools fasta [options] <in.mat>
