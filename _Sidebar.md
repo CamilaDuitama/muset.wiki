@@ -1,4 +1,5 @@
 * [Home](home)
 * [Installation](installation)
 * [muset pipeline](muset-pipeline)
+* [muset_pa pipeline](muset_pa-pipeline)
 * [kmat_tools](kmat_tools)
