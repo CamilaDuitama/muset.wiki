@@ -1,4 +1,5 @@
-`kmat_tools` is a collection of tools to process text-based k-mer matrices
+`kmat_tools` is a collection of tools mainly thought to process text-based k-mer matrices.
+It is exploited by the main pipelines to build unitig matrices.
 
 ```
 kmat_tools v0.2
